@@ -1,0 +1,6 @@
+#teeraform  isko hide kar dega jab bhi github pe puh karoge yeh code to nahi jayega
+terraform.tfstate
+terraform.tfstate.backup
+#yeh bana jaruri hai kyoki jb app terraform init chalate hain to ek folder banta hai jo github pe nahi jani chahiye .terraform/  isme plugings hote hai hai aur .tfvar  me personal veriable 
+.terraform/
+.tfvar
